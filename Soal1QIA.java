@@ -1,8 +1,8 @@
 // Scanner diimpor agar program bisa membaca input yang diketik pengguna
 import java.util.Scanner;
 
-// Kelas utama harus bernama sama dengan nama file (Soal1)
-public class Soal1 {
+// Kelas utama harus bernama sama dengan nama file (Soal1QIA)
+public class Soal1QIA {
     // Method main adalah titik awal program dijalankan
     public static void main(String[] args) {
         // Harga kopi disimpan sebagai konstanta agar mudah diubah dan tidak "angka ajaib"
