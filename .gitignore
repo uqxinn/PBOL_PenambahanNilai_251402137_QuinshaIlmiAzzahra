@@ -1,0 +1,8 @@
+# Mengabaikan file hasil kompilasi Java.
+*.class
+
+# Mengabaikan file konfigurasi sistem Mac.
+.DS_Store
+
+# Mengabaikan konfigurasi lokal VS Code.
+.vscode/
