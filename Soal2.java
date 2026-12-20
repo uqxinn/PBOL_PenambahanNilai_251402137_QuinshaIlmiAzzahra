@@ -1,5 +1,5 @@
 // Kelas utama harus bernama sama dengan nama file (Soal2QIA)
-public class Soal2QIA {
+public class Soal2{
     // Method main adalah titik awal program dijalankan
     public static void main(String[] args) {
         // Kelima nilai kuis Andi disimpan dalam satu array agar mudah diproses dengan loop

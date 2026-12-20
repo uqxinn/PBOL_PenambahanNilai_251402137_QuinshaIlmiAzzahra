@@ -1,5 +1,5 @@
 // Kelas utama harus bernama sama dengan nama file (Soal3QIA)
-public class Soal3QIA {
+public class Soal3{
     // Method hitungBiaya dibuat static agar bisa dipanggil langsung dari main tanpa membuat objek
     static int hitungBiaya(int jam) {
         // Tarif jam pertama disimpan sebagai konstanta agar mudah diubah
